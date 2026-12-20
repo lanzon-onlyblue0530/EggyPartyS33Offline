@@ -1,6 +1,6 @@
 # Eggy Party S33 Offline
 ------------------------------------------------------------------------------------
-This is an offline server for Eggy Party developed by Skydream Studio.
+This is an offline for Eggy Party developed by Skydream Studio.
 
 Built on the v1.0.133 installation package. To use it, simply import all resources from this repository into `/storage/emulated/0/Android/data/com.netease.party.cc/`.
 
